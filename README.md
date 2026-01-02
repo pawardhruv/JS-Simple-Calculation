@@ -6,7 +6,7 @@ CLASSIC PAWAR | OFFICIAL RECEIPT
 
 STEP 1: ENTERING THE PRODUCT WHICH YOU WANT TO BUY
 
-![Entering Product Name](https://github.com/user-attachments/assets/7f1079d5-edde-4f5f-9cfd-753033ab7cba)
+![Product Name](https://github.com/user-attachments/assets/c3e6e4ec-ba2f-4af1-aeb3-dd868bb290b6)
 
 STEP 2: QUANTITY OF PRODUCT
 
