@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Classic Pawar | Official Receipt</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./img/favicon.webp" type="image/x-icon" >
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Rowdies:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="bill-container">
+    <div class="top-accent"></div>
+    
+    <header>
+        <div class="store-info">
+            <h1>Classic<span> Pawar</span></h1>
+            <p>Quality You Can Feel, Performance You can Trust</p>
+        </div>
+        <div class="bill-label">
+            <div class="tag">OFFICIAL BILL</div>
+            <p id="date-text"></p>
+        </div>
+    </header>
+
+    <div class="equipment-list">
+        <table>
+            <thead>
+                <tr>
+                    <th>Accessory Description</th>
+                    <th>Qty</th>
+                    <th>Price</th>
+                    <th class="right">Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td id="Product_Name" class="gear-name">Loading...</td>
+                    <td id="Quantity">0</td>
+                    <td id="Price">₹0</td>
+                    <td id="Total" class="right bold">₹0</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="billing-footer">
+        <div class="signature-area">
+            <div class="stamp">VERIFIED BY PAWAR</div>
+            <p>Thank you for choosing us for your next innings! 🏏</p>
+        </div>
+        
+        <div class="final-box">
+            <span class="total-label">Payable Amount</span>
+            <span id="Grand_Total" class="total-value">₹0</span>
+        </div>
+    </div>
+
+    <div class="fine-print">
+        Goods once sold are only replaceable within 7 days. Play hard!
+    </div>
+</div>
+
+<script>
+    // Specific Cricket Prompts
+    let p_name = prompt("Enter Cricket Gear Name (e.g., English Willow Bat, Leather Ball):", "Kashmir Willow Bat");
+    let Qty = prompt("How many units?", "1");
+    let price = prompt("Enter Price per unit (₹):", "1500");
+
+    let total = parseFloat(price) * parseInt(Qty);
+
+    // Updating UI
+    document.getElementById('Product_Name').innerText = p_name;
+    document.getElementById('Quantity').innerText = Qty;
+    document.getElementById('Price').innerText = "₹" + price;
+    document.getElementById('Total').innerText = "₹" + total.toLocaleString('en-IN');
+    document.getElementById('Grand_Total').innerText = "₹" + total.toLocaleString('en-IN');
+    
+    document.getElementById('date-text').innerText = new Date().toLocaleDateString('en-GB');
+</script>
+
+</body>
+</html>

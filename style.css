@@ -1,0 +1,137 @@
+:root {
+    --pitch-green: #1b4332;
+    --grass-accent: #2d6a4f;
+    --turf-light: #95d5b2;
+    --leather-red: #a4161a;
+    --white: #ffffff;
+    --dark: #081c15;
+}
+
+body {
+    background-color: var(--dark);
+    background-image: radial-gradient(var(--grass-accent) 0.5px, transparent 0.5px);
+    background-size: 20px 20px; /* Subtle grid like a field */
+    font-family: 'Oswald', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.bill-container {
+    background: var(--white);
+    width: 600px;
+    border-radius: 4px;
+    position: relative;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    overflow: hidden;
+}
+
+.top-accent {
+    height: 8px;
+    background: linear-gradient(90deg, var(--leather-red), var(--pitch-green));
+}
+
+header {
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px dashed #eee;
+}
+
+.store-info h1 {
+    margin: 0;
+    font-family: 'Rowdies', cursive;
+    font-size: 32px;
+    color: var(--pitch-green);
+}
+
+.store-info h1 span { color: var(--leather-red); }
+
+.store-info p {
+    margin: 0;
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #666;
+}
+
+.tag {
+    background: var(--dark);
+    color: white;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#date-text {
+    font-size: 13px;
+    margin-top: 5px;
+    text-align: right;
+}
+
+.equipment-list { padding: 20px 30px; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #f4f4f4;
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.gear-name { font-weight: 600; color: var(--pitch-green); font-size: 18px; }
+.right { text-align: right; }
+.bold { font-weight: 600; }
+
+.billing-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    background: #fcfcfc;
+}
+
+.signature-area { width: 60%; }
+
+.stamp {
+    border: 2px solid var(--turf-light);
+    color: var(--turf-light);
+    width: fit-content;
+    padding: 2px 8px;
+    transform: rotate(-5deg);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.final-box {
+    text-align: right;
+    border-left: 3px solid var(--leather-red);
+    padding-left: 20px;
+}
+
+.total-label { font-size: 12px; color: #888; text-transform: uppercase; display: block; }
+
+.total-value {
+    font-size: 32px;
+    color: var(--dark);
+    font-weight: 700;
+}
+
+.fine-print {
+    text-align: center;
+    padding: 15px;
+    font-size: 11px;
+    color: #aaa;
+    background: #f1f1f1;
+}
